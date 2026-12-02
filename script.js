@@ -1,0 +1,1 @@
+const root=document.documentElement;try{root.dataset.theme=localStorage.getItem('personal-theme')||'dark'}catch{}document.querySelector('#theme').addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='light'?'dark':'light';try{localStorage.setItem('personal-theme',root.dataset.theme)}catch{}});document.querySelector('#year').textContent=new Date().getFullYear();
